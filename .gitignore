@@ -1,0 +1,18 @@
+# Virtual Environments
+.venv/
+.venv1/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# IDE settings
+.idea/
+.vscode/
+
+# Dataset and Generated (Training) Data
+Dataset/
+embeddings.npy
+
